@@ -172,6 +172,21 @@ part 'com/hydrologis/smash/import_export_plugins/utils/gtt_utilities.dart';
 ```
 
 
+### Localization
+
+* Change all instances of `SL` into `IEL` for gtt_import.dart, gtt_export.dart, and gtt_utilities.dart.
+
+* Copy all `gttExport_*` from Hyakumori's intl_en.arb GitHub repository and place into i10n/intl_en.arb
+
+* Copy all `gttImport_*` from Hyakumori's intl_en.arb GitHub repository and place into i10n/intl_en.arb
+
+* Copy the following from Hyakumori's intl_en.arb GitHub repository and place into i10n/intl_en.arb:
+
+  * exportWidget_exportToGTT
+  * importWidget_importFromGeoTaskTracker
+  * settings_serverUsername
+  * settings_pleaseEnterValidUsername
+
 
 
 
